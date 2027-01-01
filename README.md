@@ -537,51 +537,6 @@ Si vous avez terminé en avance, choisissez un ou plusieurs défis (un commit pa
 3. **Modification :** un double-clic sur le titre d'une tâche permet de le modifier.
 4. **Horloge masquable :** ajoutez un bouton qui affiche ou masque l'horloge. Ajoutez un `console.log` dans la fonction de nettoyage et observez quand elle est appelée.
 
----
-
-## Restitution
-
-Votre code est hébergé sur **GitHub**, et vous remettez **le lien de votre dépôt** dans **Google Classroom**.
-
-### Vérifications avant la remise
-
-- [ ] Le dépôt `tp-react-taches` est **public** sur votre compte.
-- [ ] Il contient **au moins 6 commits**, de « Étape 0 » à « Étape 5 », avec les messages indiqués.
-- [ ] Le dossier `node_modules/` **n'est pas** sur GitHub.
-- [ ] Le projet démarre après un clonage :
-  ```bash
-  git clone https://github.com/VOTRE-COMPTE/tp-react-taches.git
-  cd tp-react-taches/mes-taches
-  npm install
-  npm run dev
-  ```
-- [ ] `npm run lint` ne signale aucune erreur.
-- [ ] Votre nom apparaît dans le pied de page.
-
-### Remettre le lien dans Google Classroom
-
-1. Copiez l'URL de votre dépôt, de la forme `https://github.com/VOTRE-COMPTE/tp-react-taches`.
-2. Dans Google Classroom, ouvrez le devoir **« TP React – Mes tâches »**.
-3. Dans le panneau **« Votre travail »**, cliquez sur **« + Ajouter ou créer » → « Lien »**, puis collez l'URL.
-4. Cliquez sur **« Remettre »**.
-
-> ⚠️ Seuls les commits **poussés** (`git push`) avant la date limite du devoir seront pris en compte. Vérifiez sur la page GitHub de votre dépôt que tout y est.
-> Si vous poussez des corrections après avoir remis le devoir, inutile de le remettre à nouveau : le lien reste le même.
-
-### Grille d'évaluation indicative (/20)
-
-| Critère | Points |
-|---|---|
-| Étape 0 – Projet Vite propre, ressources intégrées, dépôt correct | 2 |
-| Étape 1 – Composants séparés et assemblés | 2 |
-| Étape 2 – Props, `children`, liste avec `key` | 3 |
-| Étape 3 – Événements, `useState`, état remonté, mises à jour immuables | 4 |
-| Étape 4 – Formulaire contrôlé, filtres, valeurs dérivées | 4 |
-| Étape 5 – `useEffect` avec dépendances correctes et nettoyage | 3 |
-| Qualité : commits réguliers et bien nommés, code lisible, lint sans erreur | 2 |
-| *Bonus* | *+1 à +2* |
-
----
 
 ## Aide-mémoire
 
